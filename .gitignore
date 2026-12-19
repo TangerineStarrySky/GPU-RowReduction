@@ -2,7 +2,8 @@
 /.local/
 /.venv/
 /build/
-/docs/
+/docs/*
+!/docs/report.pdf
 __pycache__/
 *.py[cod]
 .pytest_cache/

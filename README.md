@@ -1,6 +1,8 @@
-# Softmax 与 RMSNorm 的 GPU 性能对比与 CUDA 归约优化
+# Softmax 与 RMSNorm 的 GPU 性能分析与优化
 
-本仓库提供《矩阵形状对 Softmax 与 RMSNorm 性能的影响》的实验代码与 [exp01 数据](runs/exp01/)。在同一张 NVIDIA GPU 上，先比较朴素 CUDA、Triton 和 PyTorch 的前向性能，再研究 CUDA 每行分配多少线程更合适。
+**[实验报告](docs/report.pdf) · [实验数据](runs/exp01/)**
+
+本项目在同一张 NVIDIA GeForce RTX 4060 Laptop GPU 上比较朴素 CUDA、Triton 和 PyTorch 的前向性能，分析矩阵行数与行长如何影响并行度和访存效率。在此基础上，为两个算子分别校准 CUDA 归约策略，根据矩阵形状决定每行由一个 Warp（32 个线程）还是一个 Block（256 个线程）处理。
 
 - **查看结果**　[三种实现的基线耗时](runs/exp01/baseline.csv) · [最终验证汇总](runs/exp01/refined/summary.csv) · [逐形状结果](runs/exp01/refined/shapes.csv)
 - **离线核验**　运行 `python3 -m rowbench.verify`，无需 GPU。
