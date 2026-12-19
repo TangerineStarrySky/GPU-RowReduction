@@ -1,0 +1,57 @@
+{
+  "shared": true,
+  "rules": {
+    "softmax": {
+      "few_rows": 256,
+      "warp_few": 0,
+      "warp_many": 1536,
+      "multi_from": 0
+    },
+    "rmsnorm": {
+      "few_rows": 256,
+      "warp_few": 0,
+      "warp_many": 1536,
+      "multi_from": 0
+    }
+  },
+  "shared_candidate": {
+    "few_rows": 256,
+    "warp_few": 0,
+    "warp_many": 1536,
+    "multi_from": 0
+  },
+  "per_op_candidates": {
+    "softmax": {
+      "few_rows": 256,
+      "warp_few": 0,
+      "warp_many": 1536,
+      "multi_from": 0
+    },
+    "rmsnorm": {
+      "few_rows": 256,
+      "warp_few": 0,
+      "warp_many": 768,
+      "multi_from": 0
+    }
+  },
+  "best_fixed": {
+    "softmax": "block",
+    "rmsnorm": "block"
+  },
+  "environment": {
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "driver": "546.83",
+    "sm_count": 24,
+    "memory": 8585216000,
+    "capability": [
+      8,
+      9
+    ],
+    "torch": "2.5.1+cu121",
+    "cuda": "12.1",
+    "python": "3.12.3",
+    "nvcc": "nvcc: NVIDIA (R) Cuda compiler driver\nCopyright (c) 2005-2023 NVIDIA Corporation\nBuilt on Wed_Nov_22_10:17:15_PST_2023\nCuda compilation tools, release 12.3, V12.3.107\nBuild cuda_12.3.r12.3/compiler.33567101_0",
+    "library_sha256": "89359519406d1abf81f01de094b557607b901ad7b8e0266abc1a1746aa8cbdbf"
+  },
+  "calibration_sha256": "450355d2bf0f98f8cde3524fa6429b2feb1e23c74bf26d8580d7bee22b61fd19"
+}

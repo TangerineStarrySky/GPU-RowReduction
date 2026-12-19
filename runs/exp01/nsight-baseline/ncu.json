@@ -1,0 +1,613 @@
+{
+  "environment": {
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "driver": "546.83",
+    "sm_count": 24,
+    "memory": 8585216000,
+    "capability": [
+      8,
+      9
+    ],
+    "torch": "2.5.1+cu121",
+    "cuda": "12.1",
+    "python": "3.12.3",
+    "nvcc": "nvcc: NVIDIA (R) Cuda compiler driver\nCopyright (c) 2005-2023 NVIDIA Corporation\nBuilt on Wed_Nov_22_10:17:15_PST_2023\nCuda compilation tools, release 12.3, V12.3.107\nBuild cuda_12.3.r12.3/compiler.33567101_0",
+    "library_sha256": "89359519406d1abf81f01de094b557607b901ad7b8e0266abc1a1746aa8cbdbf",
+    "triton": "3.1.0"
+  },
+  "baseline_sha256": "bbd9e33e866a1c2f11eed6675e1e39ee1f60ca8230c1cf4af31c09a599de7e29",
+  "seed": 2026,
+  "warmup": 10,
+  "passes": 1,
+  "samples": 1,
+  "checks": [
+    {
+      "case": [
+        "softmax",
+        8,
+        8192,
+        "naive"
+      ],
+      "status": "ok",
+      "bad": 0,
+      "nonfinite": 0,
+      "max_abs": 8.058876833222373e-09,
+      "rel_l2": 1.2591087617617887e-06,
+      "row_error": 2.09466827527649e-06
+    },
+    {
+      "case": [
+        "softmax",
+        8,
+        8192,
+        "triton"
+      ],
+      "status": "ok",
+      "bad": 0,
+      "nonfinite": 0,
+      "max_abs": 5.051593175882385e-10,
+      "rel_l2": 1.027237546723495e-07,
+      "row_error": 1.2772534319083206e-07
+    },
+    {
+      "case": [
+        "softmax",
+        8,
+        8192,
+        "torch"
+      ],
+      "status": "ok",
+      "bad": 0,
+      "nonfinite": 0,
+      "max_abs": 4.316467808185287e-10,
+      "rel_l2": 8.170491985250057e-08,
+      "row_error": 9.612773510525585e-08
+    },
+    {
+      "case": [
+        "softmax",
+        32,
+        2048,
+        "naive"
+      ],
+      "status": "ok",
+      "bad": 0,
+      "nonfinite": 0,
+      "max_abs": 2.241679862916013e-08,
+      "rel_l2": 6.571494284377392e-07,
+      "row_error": 1.5705663827247918e-06
+    },
+    {
+      "case": [
+        "softmax",
+        32,
+        2048,
+        "triton"
+      ],
+      "status": "ok",
+      "bad": 0,
+      "nonfinite": 0,
+      "max_abs": 1.985298505452482e-09,
+      "rel_l2": 8.458481157284351e-08,
+      "row_error": 9.57811607804615e-08
+    },
+    {
+      "case": [
+        "softmax",
+        32,
+        2048,
+        "torch"
+      ],
+      "status": "ok",
+      "bad": 0,
+      "nonfinite": 0,
+      "max_abs": 1.927701987619601e-09,
+      "rel_l2": 7.785250675092264e-08,
+      "row_error": 1.0722669685492292e-07
+    },
+    {
+      "case": [
+        "softmax",
+        64,
+        1024,
+        "naive"
+      ],
+      "status": "ok",
+      "bad": 0,
+      "nonfinite": 0,
+      "max_abs": 1.82516982707992e-08,
+      "rel_l2": 4.917436218525646e-07,
+      "row_error": 1.202011844725348e-06
+    },
+    {
+      "case": [
+        "softmax",
+        64,
+        1024,
+        "triton"
+      ],
+      "status": "ok",
+      "bad": 0,
+      "nonfinite": 0,
+      "max_abs": 4.898722504032005e-09,
+      "rel_l2": 8.616505322706975e-08,
+      "row_error": 1.740227162372321e-07
+    },
+    {
+      "case": [
+        "softmax",
+        64,
+        1024,
+        "torch"
+      ],
+      "status": "ok",
+      "bad": 0,
+      "nonfinite": 0,
+      "max_abs": 2.754541983396308e-09,
+      "rel_l2": 7.347080839897453e-08,
+      "row_error": 1.0819530871231109e-07
+    },
+    {
+      "case": [
+        "softmax",
+        256,
+        256,
+        "naive"
+      ],
+      "status": "ok",
+      "bad": 0,
+      "nonfinite": 0,
+      "max_abs": 5.7257029242863133e-08,
+      "rel_l2": 2.3377997247501994e-07,
+      "row_error": 6.826885510236025e-07
+    },
+    {
+      "case": [
+        "softmax",
+        256,
+        256,
+        "triton"
+      ],
+      "status": "ok",
+      "bad": 0,
+      "nonfinite": 0,
+      "max_abs": 1.3571397533551632e-08,
+      "rel_l2": 7.671454996322064e-08,
+      "row_error": 1.2466625776141882e-07
+    },
+    {
+      "case": [
+        "softmax",
+        256,
+        256,
+        "torch"
+      ],
+      "status": "ok",
+      "bad": 0,
+      "nonfinite": 0,
+      "max_abs": 1.5608324605009827e-08,
+      "rel_l2": 6.742890318907572e-08,
+      "row_error": 1.1938391253352165e-07
+    },
+    {
+      "case": [
+        "softmax",
+        4096,
+        64,
+        "naive"
+      ],
+      "status": "ok",
+      "bad": 0,
+      "nonfinite": 0,
+      "max_abs": 1.328346263540503e-07,
+      "rel_l2": 1.2912690554872424e-07,
+      "row_error": 5.381880328059196e-07
+    },
+    {
+      "case": [
+        "softmax",
+        4096,
+        64,
+        "triton"
+      ],
+      "status": "ok",
+      "bad": 0,
+      "nonfinite": 0,
+      "max_abs": 6.096294108415279e-08,
+      "rel_l2": 6.984191423367429e-08,
+      "row_error": 1.7543788999319077e-07
+    },
+    {
+      "case": [
+        "softmax",
+        4096,
+        64,
+        "torch"
+      ],
+      "status": "ok",
+      "bad": 0,
+      "nonfinite": 0,
+      "max_abs": 5.824634846662846e-08,
+      "rel_l2": 6.105741911793109e-08,
+      "row_error": 1.26776285469532e-07
+    },
+    {
+      "case": [
+        "softmax",
+        256,
+        1024,
+        "naive"
+      ],
+      "status": "ok",
+      "bad": 0,
+      "nonfinite": 0,
+      "max_abs": 2.5243690193743618e-08,
+      "rel_l2": 4.897202290634344e-07,
+      "row_error": 1.2977252481505275e-06
+    },
+    {
+      "case": [
+        "softmax",
+        256,
+        1024,
+        "triton"
+      ],
+      "status": "ok",
+      "bad": 0,
+      "nonfinite": 0,
+      "max_abs": 4.898722504032005e-09,
+      "rel_l2": 8.410910103937124e-08,
+      "row_error": 1.740227162372321e-07
+    },
+    {
+      "case": [
+        "softmax",
+        256,
+        1024,
+        "torch"
+      ],
+      "status": "ok",
+      "bad": 0,
+      "nonfinite": 0,
+      "max_abs": 2.8189919079602e-09,
+      "rel_l2": 7.275662502643552e-08,
+      "row_error": 1.430034899385646e-07
+    },
+    {
+      "case": [
+        "softmax",
+        4096,
+        4096,
+        "naive"
+      ],
+      "status": "ok",
+      "bad": 0,
+      "nonfinite": 0,
+      "max_abs": 2.9523235968789696e-08,
+      "rel_l2": 9.327665277955511e-07,
+      "row_error": 3.5473881325742695e-06
+    },
+    {
+      "case": [
+        "softmax",
+        4096,
+        4096,
+        "triton"
+      ],
+      "status": "ok",
+      "bad": 0,
+      "nonfinite": 0,
+      "max_abs": 2.99994349847732e-09,
+      "rel_l2": 9.41247380668139e-08,
+      "row_error": 1.7497768567409366e-07
+    },
+    {
+      "case": [
+        "softmax",
+        4096,
+        4096,
+        "torch"
+      ],
+      "status": "ok",
+      "bad": 0,
+      "nonfinite": 0,
+      "max_abs": 1.6134067103157346e-09,
+      "rel_l2": 7.744415300322808e-08,
+      "row_error": 1.599219103809446e-07
+    },
+    {
+      "case": [
+        "rmsnorm",
+        8,
+        8192,
+        "naive"
+      ],
+      "status": "ok",
+      "bad": 0,
+      "nonfinite": 0,
+      "max_abs": 6.304874318630027e-06,
+      "rel_l2": 6.09260366313604e-07,
+      "row_error": null
+    },
+    {
+      "case": [
+        "rmsnorm",
+        8,
+        8192,
+        "triton"
+      ],
+      "status": "ok",
+      "bad": 0,
+      "nonfinite": 0,
+      "max_abs": 9.484269751780516e-07,
+      "rel_l2": 7.398574523433139e-08,
+      "row_error": null
+    },
+    {
+      "case": [
+        "rmsnorm",
+        8,
+        8192,
+        "torch"
+      ],
+      "status": "ok",
+      "bad": 0,
+      "nonfinite": 0,
+      "max_abs": 6.43681983270028e-07,
+      "rel_l2": 5.219362969671555e-08,
+      "row_error": null
+    },
+    {
+      "case": [
+        "rmsnorm",
+        32,
+        2048,
+        "naive"
+      ],
+      "status": "ok",
+      "bad": 0,
+      "nonfinite": 0,
+      "max_abs": 2.8228335029467644e-06,
+      "rel_l2": 2.955152829504555e-07,
+      "row_error": null
+    },
+    {
+      "case": [
+        "rmsnorm",
+        32,
+        2048,
+        "triton"
+      ],
+      "status": "ok",
+      "bad": 0,
+      "nonfinite": 0,
+      "max_abs": 6.364401912151152e-07,
+      "rel_l2": 6.65061346721686e-08,
+      "row_error": null
+    },
+    {
+      "case": [
+        "rmsnorm",
+        32,
+        2048,
+        "torch"
+      ],
+      "status": "ok",
+      "bad": 0,
+      "nonfinite": 0,
+      "max_abs": 6.04702449003014e-07,
+      "rel_l2": 6.381543541410036e-08,
+      "row_error": null
+    },
+    {
+      "case": [
+        "rmsnorm",
+        64,
+        1024,
+        "naive"
+      ],
+      "status": "ok",
+      "bad": 0,
+      "nonfinite": 0,
+      "max_abs": 2.8001922141029922e-06,
+      "rel_l2": 1.930902853987811e-07,
+      "row_error": null
+    },
+    {
+      "case": [
+        "rmsnorm",
+        64,
+        1024,
+        "triton"
+      ],
+      "status": "ok",
+      "bad": 0,
+      "nonfinite": 0,
+      "max_abs": 7.206446337448824e-07,
+      "rel_l2": 7.400062894379089e-08,
+      "row_error": null
+    },
+    {
+      "case": [
+        "rmsnorm",
+        64,
+        1024,
+        "torch"
+      ],
+      "status": "ok",
+      "bad": 0,
+      "nonfinite": 0,
+      "max_abs": 7.124304728378661e-07,
+      "rel_l2": 5.938923409494343e-08,
+      "row_error": null
+    },
+    {
+      "case": [
+        "rmsnorm",
+        256,
+        256,
+        "naive"
+      ],
+      "status": "ok",
+      "bad": 0,
+      "nonfinite": 0,
+      "max_abs": 1.7032507768632854e-06,
+      "rel_l2": 1.2147408212577632e-07,
+      "row_error": null
+    },
+    {
+      "case": [
+        "rmsnorm",
+        256,
+        256,
+        "triton"
+      ],
+      "status": "ok",
+      "bad": 0,
+      "nonfinite": 0,
+      "max_abs": 1.0107976233797444e-06,
+      "rel_l2": 6.876971334217414e-08,
+      "row_error": null
+    },
+    {
+      "case": [
+        "rmsnorm",
+        256,
+        256,
+        "torch"
+      ],
+      "status": "ok",
+      "bad": 0,
+      "nonfinite": 0,
+      "max_abs": 7.062381919276106e-07,
+      "rel_l2": 5.771831446284448e-08,
+      "row_error": null
+    },
+    {
+      "case": [
+        "rmsnorm",
+        4096,
+        64,
+        "naive"
+      ],
+      "status": "ok",
+      "bad": 0,
+      "nonfinite": 0,
+      "max_abs": 9.980977324630658e-07,
+      "rel_l2": 7.999643396662518e-08,
+      "row_error": null
+    },
+    {
+      "case": [
+        "rmsnorm",
+        4096,
+        64,
+        "triton"
+      ],
+      "status": "ok",
+      "bad": 0,
+      "nonfinite": 0,
+      "max_abs": 8.15430305056708e-07,
+      "rel_l2": 6.404881399136746e-08,
+      "row_error": null
+    },
+    {
+      "case": [
+        "rmsnorm",
+        4096,
+        64,
+        "torch"
+      ],
+      "status": "ok",
+      "bad": 0,
+      "nonfinite": 0,
+      "max_abs": 7.452245753825082e-07,
+      "rel_l2": 5.5312964835726456e-08,
+      "row_error": null
+    },
+    {
+      "case": [
+        "rmsnorm",
+        256,
+        1024,
+        "naive"
+      ],
+      "status": "ok",
+      "bad": 0,
+      "nonfinite": 0,
+      "max_abs": 2.8291700688853894e-06,
+      "rel_l2": 2.109688493929556e-07,
+      "row_error": null
+    },
+    {
+      "case": [
+        "rmsnorm",
+        256,
+        1024,
+        "triton"
+      ],
+      "status": "ok",
+      "bad": 0,
+      "nonfinite": 0,
+      "max_abs": 9.73962063888223e-07,
+      "rel_l2": 6.746448265998407e-08,
+      "row_error": null
+    },
+    {
+      "case": [
+        "rmsnorm",
+        256,
+        1024,
+        "torch"
+      ],
+      "status": "ok",
+      "bad": 0,
+      "nonfinite": 0,
+      "max_abs": 7.064650571209086e-07,
+      "rel_l2": 5.575980232055916e-08,
+      "row_error": null
+    },
+    {
+      "case": [
+        "rmsnorm",
+        4096,
+        4096,
+        "naive"
+      ],
+      "status": "ok",
+      "bad": 0,
+      "nonfinite": 0,
+      "max_abs": 7.97125420692879e-06,
+      "rel_l2": 4.290730347624329e-07,
+      "row_error": null
+    },
+    {
+      "case": [
+        "rmsnorm",
+        4096,
+        4096,
+        "triton"
+      ],
+      "status": "ok",
+      "bad": 0,
+      "nonfinite": 0,
+      "max_abs": 1.1987966068716105e-06,
+      "rel_l2": 6.776090793520615e-08,
+      "row_error": null
+    },
+    {
+      "case": [
+        "rmsnorm",
+        4096,
+        4096,
+        "torch"
+      ],
+      "status": "ok",
+      "bad": 0,
+      "nonfinite": 0,
+      "max_abs": 1.0292982128845551e-06,
+      "rel_l2": 5.5632902816776865e-08,
+      "row_error": null
+    }
+  ]
+}

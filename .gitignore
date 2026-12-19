@@ -1,0 +1,31 @@
+# Local environment, generated files and manuscript
+/.local/
+/.venv/
+/build/
+/docs/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.so
+*.o
+*.log
+*.nsys-rep
+*.ncu-rep
+*.sqlite*
+*.qdstrm
+
+# Publish only the exp01 measurements, policy files and analysis tables.
+/runs/*
+!/runs/exp01/
+/runs/exp01/**
+!/runs/exp01/supplement/
+!/runs/exp01/refined/
+!/runs/exp01/nsight-baseline/
+!/runs/exp01/nsight-switch/
+!/runs/exp01/**/*.json
+!/runs/exp01/**/*.jsonl
+!/runs/exp01/**/*.csv
+!/runs/exp01/nsight-*/versions.txt
+!/runs/exp01/SHA256SUMS
+/runs/exp01/**/counters.csv
+/runs/exp01/**/*_cuda_gpu_trace.csv

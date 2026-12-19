@@ -1,0 +1,38 @@
+{
+  "plan_sha256": "c07a5b738f21dcfe014e264709e65452db8b761b5b85c5beff5e55925e212e86",
+  "extra_sha256": "8329479e0f5e0cc723c5a5bcaec6954baf59669db3b5a4f468c4537c7a352286",
+  "rules": {
+    "softmax": {
+      "cuts": [
+        256,
+        1280
+      ],
+      "warp_max": [
+        0,
+        768,
+        1536
+      ],
+      "multi_min": [
+        0,
+        0,
+        0
+      ]
+    },
+    "rmsnorm": {
+      "cuts": [
+        416,
+        1280
+      ],
+      "warp_max": [
+        0,
+        768,
+        1536
+      ],
+      "multi_min": [
+        0,
+        0,
+        0
+      ]
+    }
+  }
+}

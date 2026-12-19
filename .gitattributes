@@ -1,0 +1,3 @@
+# Preserve exact file bytes used by the experiment's integrity checks.
+/runs/exp01/** -text
+*.sh text eol=lf

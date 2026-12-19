@@ -1,0 +1,5 @@
+# Install a CUDA-enabled PyTorch build suitable for the target GPU.
+# Use its compatible Triton version on Linux.
+torch>=2.5
+triton>=3.1
+matplotlib>=3.6

@@ -1,0 +1,106 @@
+{
+  "environment": {
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "driver": "546.83",
+    "sm_count": 24,
+    "memory": 8585216000,
+    "capability": [
+      8,
+      9
+    ],
+    "torch": "2.5.1+cu121",
+    "cuda": "12.1",
+    "python": "3.12.3",
+    "nvcc": "nvcc: NVIDIA (R) Cuda compiler driver\nCopyright (c) 2005-2023 NVIDIA Corporation\nBuilt on Wed_Nov_22_10:17:15_PST_2023\nCuda compilation tools, release 12.3, V12.3.107\nBuild cuda_12.3.r12.3/compiler.33567101_0",
+    "library_sha256": "89359519406d1abf81f01de094b557607b901ad7b8e0266abc1a1746aa8cbdbf"
+  },
+  "timing": {
+    "warmup": 10,
+    "rounds": 10,
+    "repeats": 50
+  },
+  "seed": 2026,
+  "policy_sha256": "9c15eea0e20707ca01c281b628109e50f52d0feba3f9073b8eddbd4be9d18910",
+  "orders": [
+    "forward",
+    "reverse",
+    "shuffled"
+  ],
+  "shapes": [
+    [
+      320,
+      128
+    ],
+    [
+      320,
+      384
+    ],
+    [
+      320,
+      1024
+    ],
+    [
+      320,
+      1536
+    ],
+    [
+      320,
+      2048
+    ],
+    [
+      384,
+      128
+    ],
+    [
+      384,
+      384
+    ],
+    [
+      384,
+      1024
+    ],
+    [
+      384,
+      1536
+    ],
+    [
+      384,
+      2048
+    ],
+    [
+      448,
+      128
+    ],
+    [
+      448,
+      384
+    ],
+    [
+      448,
+      1024
+    ],
+    [
+      448,
+      1536
+    ],
+    [
+      448,
+      2048
+    ]
+  ],
+  "source": "runs/exp01",
+  "policy": {
+    "softmax": {
+      "few_rows": 256,
+      "warp_few": 0,
+      "warp_many": 1536,
+      "multi_from": 0
+    },
+    "rmsnorm": {
+      "few_rows": 256,
+      "warp_few": 0,
+      "warp_many": 1536,
+      "multi_from": 0
+    }
+  }
+}
